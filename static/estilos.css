@@ -1,0 +1,137 @@
+
+body {
+    background-color: #f3f3f3;
+    margin: 0;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 100px;
+}
+
+.boton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 120px;
+    height: 110px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.ejercicio1 {
+    background-color: #b10cae;
+}
+
+.ejercicio2 {
+    background-color: #8cc91c;
+}
+
+
+
+.formulario-compras {
+    background-color: white;
+    width: 460px;
+    max-width: calc(100% - 40px);
+    padding: 25px;
+    margin: 55px auto;
+    border-radius: 5px;
+    box-shadow: 0 2px 6px #cccccc;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.formulario-compras h1 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.formulario-compras label {
+    display: block;
+    text-align: center;
+    color: #666666;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.formulario-compras input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+.formulario-compras button {
+    display: block;
+    background-color: #0080ff;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin: 20px auto;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.resultados-compras {
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+.resultados-compras p {
+    margin-bottom: 18px;
+}
+
+.formulario-login {
+    background-color: white;
+    width: 460px;
+    max-width: calc(100% - 40px);
+    padding: 25px;
+    margin: 55px auto;
+    border-radius: 5px;
+    box-shadow: 0 2px 6px #cccccc;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.formulario-login h1 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.formulario-login label {
+    display: block;
+    text-align: center;
+    color: #666666;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.formulario-login input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+.formulario-login button {
+    display: block;
+    background-color: #0080ff;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin: 20px auto;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.resultado-login {
+    margin-top: 20px;
+    font-size: 15px;
+}
